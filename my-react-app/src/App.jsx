@@ -11,7 +11,7 @@ import {
   ABOUT_CARDS,
   LORE_ENTRIES,
   MEDIA_GALLERY,
-} from "./Data/CharacterData";
+} from "./CharacterData/Data";
 
 function App() {
   const [activePage, setActivePage] = useState("home");
