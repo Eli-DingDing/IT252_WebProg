@@ -5,12 +5,12 @@ import CharacterCard from "./Components/CharacterCard";
 import ArcAccordionItem from "./Components/ArcAccordionItem";
 import InfoModal from "./Components/InfoModal";
 import {
-  Featured_Videos,
-  Characters,
-  Story_Arcs,
-  About,
-  Lore,
-  Media,
+  Featured_Videos as FEATURED_VIDEOS,
+  Characters as CHARACTERS,
+  Story_Arcs as STORY_ARCS,
+  About as ABOUT_CARDS,
+  Lore as LORE_ENTRIES,
+  Media as MEDIA_GALLERY,
 } from "./CharacterData/Data";
 
 function App() {
